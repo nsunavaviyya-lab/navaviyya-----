@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NAVAVIYYA ARABIC COLLEGE | Future Edition</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <style>
+    :root {
+      --glass: rgba(255, 255, 255, 0.1);
+      --glass-border: rgba(255, 255, 255, 0.2);
+      --primary-glow: #007bff;
+      --accent-gold: #ffc107;
+      --dark-bg: #0a0e14;
+    }
+
+    body {
+      font-family: 'Outfit', sans-serif;
+      background-color: var(--dark-bg);
+      color: #e0e0e0;
+      overflow-x: hidden;
+    }
+
+    /* Animated Background Mesh */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0; left: 0; width: 100%; height: 100%;
+      background: radial-gradient(circle at 20% 30%, rgba(0, 123, 255, 0.15) 0%, transparent 40%),
+                  radial-gradient(circle at 80% 70%, rgba(255, 193, 7, 0.1) 0%, transparent 40%);
+      z-index: -1;
+    }
+
+    /* Futuristic Navbar */
+    .navbar {
+      background: rgba(10, 14, 20, 0.8) !important;
+      backdrop-filter: blur(15px);
+      border-bottom: 1px solid var(--glass-border);
+      transition: all 0.4s;
+    }
+
+    .navbar-brand {
+      font-weight: 800;
+      letter-spacing: 1px;
+      color: #fff !important;
+      background: linear-gradient(to right, #fff, var(--accent-gold));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 160px 0 100px;
+      position: relative;
+    }
+
+    .hero h1 {
+      font-weight: 800;
+      font-size: clamp(2.5rem, 6vw, 4.5rem);
+      line-height: 1.1;
+      margin-bottom: 25px;
+      color: #fff;
+    }
+
+    .hero .lead {
+      color: #b0b0b0;
+      font-weight: 300;
+    }
+
+    .btn-warning {
+      background: var(--accent-gold);
+      border: none;
+      box-shadow: 0 0 20px rgba(255, 193, 7, 0.4);
+      font-weight: 600;
+      padding: 12px 30px;
+    }
+
+    /* Stats Grid Custom CSS */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      margin-top: 50px;
+    }
+
+    .stat {
+      background: var(--glass);
+      border: 1px solid var(--glass-border);
+      backdrop-filter: blur(10px);
+      padding: 30px;
+      border-radius: 20px;
+      text-align: center;
+      transition: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+
+    .stat:hover {
+      transform: translateY(-10px);
+      border-color: var(--accent-gold);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    }
+
+    .stat .num {
+      font-size: 2.5rem;
+      font-weight: 800;
+      color: var(--accent-gold);
+      display: block;
+    }
+
+    /* Message Cards */
+    .bg-light-2, .bg-light-3 {
+      background: rgba(255,255,255,0.03);
+      padding: 80px 0;
+      border-radius: 50px;
+      margin: 40px 0;
+    }
+
+    .img-fluid.rounded-3 {
+      border: 1px solid var(--glass-border);
+      padding: 10px;
+      background: var(--glass);
+    }
+
+    .section-title {
+      font-size: 2.5rem;
+      font-weight: 700;
+      margin-bottom: 20px;
+      color: #fff;
+    }
+
+    /* Gallery Blur effect */
+    .gallery-img-wrapper {
+      overflow: hidden;
+      border-radius: 15px;
+      cursor: pointer;
+    }
+    
+    .gallery-img-wrapper img {
+      transition: 0.5s;
+    }
+
+    .gallery-img-wrapper:hover img {
+      transform: scale(1.1);
+      filter: brightness(1.2);
+    }
+
+    footer {
+      background: #05070a;
+      padding: 80px 0 30px;
+      border-top: 1px solid var(--glass-border);
+    }
+
+    /* Scrollbar */
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: var(--dark-bg); }
+    ::-webkit-scrollbar-thumb { background: var(--accent-gold); border-radius: 10px; }
+
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">NAVAVIYYA ARABIC COLLEGE</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+        <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link text-white" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#about">Admission</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#gallery">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#values">Publication</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#contact">Contact</a></li>
+        </ul>
+        <a href="#login" class="btn btn-warning ms-lg-3">Student Login</a>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-8" data-aos="fade-right">
+          <p class="text-uppercase small mb-2 tracking-widest text-warning">Innovation in Tradition</p>
+          <h1>NAVAVIYYA ARABIC COLLEGE <span style="color:var(--accent-gold)">KARIPUR</span></h1>
+          <p class="lead mb-4">
+            Bridging classical Islamic heritage with future-ready academics. We craft scholars who are 
+            spiritually grounded and intellectually limitless.
+          </p>
+          <div class="d-flex gap-3">
+            <a href="#about" class="btn btn-warning btn-lg">Apply Portal 2026</a>
+            <a href="#about" class="btn btn-outline-light btn-lg">Virtual Tour</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-5" data-aos="fade-up">The Stories We Made Together</h2>
+      <div class="grid">
+        <div class="stat" data-aos="zoom-in" data-aos-delay="100">
+          <span class="num" data-val="9">0</span>
+          <div class="label">Ventures</div>
+        </div>
+        <div class="stat" data-aos="zoom-in" data-aos-delay="200">
+          <span class="num" data-val="459">0</span>
+          <div class="label">Scholars</div>
+        </div>
+        <div class="stat" data-aos="zoom-in" data-aos-delay="300">
+          <span class="num" data-val="2000">0</span>
+          <div class="label">Alumni</div>
+        </div>
+        <div class="stat" data-aos="zoom-in" data-aos-delay="400">
+          <span class="num" data-val="300">0</span>
+          <div class="label">Falakki's</div>
+        </div>
+         <div class="stat" data-aos="zoom-in" data-aos-delay="200">
+          <span class="num" data-val="160">0</span>
+          <div class="label">Students</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-5" id="about">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6" data-aos="fade-up">
+          <h2 class="section-title">About NAVAVIYYA</h2>
+          <p class="text-warning">Nurturing Excellence Since Our Foundation</p>
+          <p>
+            At Navaviyya, we provide a synthesized education system that integrates classical Islamic studies with 
+            contemporary academic disciplines. Our unique <i>Kundoor System</i> methodology ensures students are 
+            ready for global challenges.
+          </p>
+          <a href="#contact" class="btn btn-outline-warning mt-3">Read Full Heritage</a>
+        </div>
+        <div class="col-lg-6" data-aos="fade-left">
+          <div class="position-relative">
+            <img src="https://images.unsplash.com/photo-1523050853064-8d27a1939851?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Campus" class="img-fluid rounded-3 shadow-lg" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="py-5" id="admission">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-5" data-aos="fade-right">
+        <h2 class="section-title">Admission <span class="text-warning">2026</span></h2>
+        <p class="lead text-secondary">Join a community of scholars dedicated to spiritual and intellectual growth.</p>
+        <ul class="list-unstyled mt-4">
+          <li class="mb-3 d-flex align-items-center"><span class="btn btn-sm btn-warning rounded-circle me-3">1</span> SSLC/Equivalent Completion</li>
+          <li class="mb-3 d-flex align-items-center"><span class="btn btn-sm btn-warning rounded-circle me-3">2</span> Entrance Assessment</li>
+          <li class="mb-3 d-flex align-items-center"><span class="btn btn-sm btn-warning rounded-circle me-3">3</span> Personal Interview</li>
+        </ul>
+      </div>
+      <div class="col-lg-7" data-aos="fade-left">
+        <div class="bg-light-2 p-4 p-md-5 rounded-5 border border-secondary shadow-lg">
+          <h3 class="text-white mb-4">Registration Portal</h3>
+          <form id="registrationForm">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label small text-warning">Full Name</label>
+                <input type="text" class="form-control bg-dark border-secondary text-white p-3 rounded-3" placeholder="Enter name" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label small text-warning">Email Address</label>
+                <input type="email" class="form-control bg-dark border-secondary text-white p-3 rounded-3" placeholder="name@email.com" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label small text-warning">Phone Number</label>
+                <input type="tel" class="form-control bg-dark border-secondary text-white p-3 rounded-3" placeholder="+91 0000 0000" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label small text-warning">Course Selection</label>
+                <select class="form-select bg-dark border-secondary text-white p-3 rounded-3">
+                  <option selected disabled>Choose Course</option>
+                  <option>Afzal (Preliminary)</option>
+                  <option>Navavi Course</option>
+                  <option>Post Graduate Research</option>
+                </select>
+              </div>
+              <div class="col-12 mt-4">
+                <button type="submit" class="btn btn-warning w-100 py-3 fw-bold text-uppercase tracking-widest">
+                  Submit Application
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+ <section class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-5" data-aos="fade-up">Our Leadership</h2>
+    <div class="row g-4 justify-content-center">
+      
+      <div class="col-lg-4 col-md-6" data-aos="flip-left">
+        <div class="bg-light-2 h-100 p-4 rounded-5 border border-secondary">
+          <div class="d-flex align-items-center mb-4">
+            <div class="rounded-circle overflow-hidden border border-warning me-3" style="width: 70px; height: 70px; flex-shrink: 0;">
+              <img src="musthafa.jpg" class="w-100 h-100 object-fit-cover" alt="Principal">
+            </div>
+            <div>
+              <h5 class="mb-0 text-white">Dr. Musthafa Darimi</h5>
+              <p class="text-warning mb-0 small">Principal</p>
+            </div>
+          </div>
+          <p class="small mb-0">"We are committed to nurturing a generation of visionary individuals who excel in both worlds."</p>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6" data-aos="flip-right">
+        <div class="bg-light-3 h-100 p-4 rounded-5 border border-secondary">
+          <div class="d-flex align-items-center mb-4">
+            <div class="rounded-circle overflow-hidden border border-warning me-3" style="width: 70px; height: 70px; flex-shrink: 0;">
+              <img src="mahiri.jpg" class="w-100 h-100 object-fit-cover" alt="Chairman">
+            </div>
+            <div>
+              <h5 class="mb-0 text-white">Dr. Jouhar Mahiri</h5>
+              <p class="text-warning mb-0 small">Chairman</p>
+            </div>
+          </div>
+          <p class="small mb-0">"Bridging traditional wisdom and contemporary advancements for social responsibility."</p>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6" data-aos="flip-right">
+        <div class="bg-light-3 h-100 p-4 rounded-5 border border-secondary">
+          <div class="d-flex align-items-center mb-4">
+            <div class="rounded-circle overflow-hidden border border-warning me-3" style="width: 70px; height: 70px; flex-shrink: 0;">
+              <img src="tha.jpg" class="w-100 h-100 object-fit-cover" alt="Convener">
+            </div>
+            <div>
+              <h5 class="mb-0 text-white">Thajudheen Yamani</h5>
+              <p class="text-warning mb-0 small">Convener</p>
+            </div>
+          </div>
+          <p class="small mb-0">"Empowering our students with tools to lead the future with integrity and knowledge."</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+  <section class="py-5" id="gallery">
+    <div class="container">
+      <h2 class="section-title text-center mb-5" data-aos="fade-down">Future Campus</h2>
+      <div class="row g-3">
+        <div class="col-6 col-lg-3" data-aos="zoom-in" data-aos-delay="100">
+          <div class="gallery-img-wrapper"><img src="https://via.placeholder.com/400x300/111/444" class="img-fluid" alt=""></div>
+        </div>
+        <div class="col-6 col-lg-3" data-aos="zoom-in" data-aos-delay="200">
+          <div class="gallery-img-wrapper"><img src="https://via.placeholder.com/400x300/222/555" class="img-fluid" alt=""></div>
+        </div>
+        <div class="col-6 col-lg-3" data-aos="zoom-in" data-aos-delay="300">
+            <div class="gallery-img-wrapper"><img src="https://via.placeholder.com/400x300/333/666" class="img-fluid" alt=""></div>
+          </div>
+          <div class="col-6 col-lg-3" data-aos="zoom-in" data-aos-delay="400">
+            <div class="gallery-img-wrapper"><img src="https://via.placeholder.com/400x300/444/777" class="img-fluid" alt=""></div>
+          </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="row gy-5">
+        <div class="col-md-5">
+          <h3 class="text-white mb-4">NAVAVIYYA ARABIC COLLEGE</h3>
+          <p>Navaviyya Arabic College Karipur is more than an institution; it is a movement towards a better, educated society.</p>
+        </div>
+        <div class="col-md-3">
+          <h6 class="text-warning text-uppercase mb-4">Navigation</h6>
+          <ul class="list-unstyled">
+            <li><a href="#" class="text-secondary text-decoration-none">Privacy Policy</a></li>
+            <li><a href="#" class="text-secondary text-decoration-none">Terms of Service</a></li>
+            <li><a href="#" class="text-secondary text-decoration-none">Alumni Portal</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h6 class="text-warning text-uppercase mb-4">Contact Hub</h6>
+          <p class="text-secondary">Malappuram, Kerala 676508<br>Email: help@navaviyya.com<br>Tel: +91 8281446741</p>
+        </div>
+      </div>
+      <div class="text-center mt-5 pt-4 border-top border-secondary">
+        <p class="small text-secondary">© 2026 NAVAVIYYA ARABIC COLLEGE. PRODUCED FOR THE FUTURE.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  
+  <script>
+    // Initialize AOS
+    AOS.init({ duration: 1000, once: true });
+
+    // Navbar Scroll Effect
+    window.onscroll = function() {
+      if (document.body.scrollTop > 50 || document.documentElement.scrollTop > 50) {
+        document.querySelector(".navbar").style.padding = "10px 0";
+        document.querySelector(".navbar").style.boxShadow = "0 10px 30px rgba(0,0,0,0.5)";
+      } else {
+        document.querySelector(".navbar").style.padding = "20px 0";
+        document.querySelector(".navbar").style.boxShadow = "none";
+      }
+    };
+
+    // Number Counter Animation
+    const counters = document.querySelectorAll('.num');
+    const speed = 200;
+
+    const startCounters = () => {
+        counters.forEach(counter => {
+            const updateCount = () => {
+                const target = +counter.getAttribute('data-val');
+                const count = +counter.innerText;
+                const inc = target / speed;
+
+                if (count < target) {
+                    counter.innerText = Math.ceil(count + inc);
+                    setTimeout(updateCount, 15);
+                } else {
+                    counter.innerText = target + "+";
+                }
+            };
+            updateCount();
+        });
+    }
+
+    // Trigger counter when in view
+    let observer = new IntersectionObserver((entries) => {
+        if(entries[0].isIntersecting) startCounters();
+    }, { threshold: 0.5 });
+    
+    observer.observe(document.querySelector('.grid'));
+  </script>
+</body>
+</html>
